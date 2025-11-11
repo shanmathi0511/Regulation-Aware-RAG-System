@@ -1,0 +1,81 @@
+Data Governance Policy
+
+Section 1.1 Purpose
+This policy establishes the governance requirements for handling, storing, processing, and transmitting data within the organization to ensure confidentiality, integrity, availability, and regulatory compliance.
+
+Section 2.1 Definitions
+“Personal Data” refers to any information relating to an identified or identifiable natural person.
+“Processor” means a third party that processes data on behalf of the organization under a valid agreement.
+
+Section 3.1 General Principles
+Data must be collected and processed for specified, explicit, and legitimate purposes and not further processed in a manner incompatible with those purposes.
+
+Section 3.2 Security Controls
+Data in transit and at rest must be protected using strong encryption aligned with organizational standards.
+Access to data must follow least privilege and be periodically reviewed.
+
+Section 4.1 Approved Storage Locations
+Production data must be stored within approved data centers or cloud environments under contractual and technical safeguards defined by the organization.
+Use of unapproved locations for production data is prohibited.
+
+Section 4.2 External Processors and Analytics
+Storing or processing personal or production data with external analytics or storage providers is prohibited unless the provider is a verified and approved data processor under a signed data processing agreement and has undergone security and privacy due diligence.
+If external processing is approved, data must be encrypted in transit and at rest, access must be restricted, and data processing must be limited to agreed purposes.
+Explicit data subject consent may be required where applicable laws or policies mandate consent for specific processing activities.
+
+Section 4.3 Data Transfers
+Cross-border data transfers must comply with applicable laws and organizational safeguards (e.g., SCCs, local residency requirements). Transfers that lack adequate safeguards are not allowed.
+
+Section 5.1 Consent and Transparency
+Where consent is required, it must be informed, specific, and unambiguous. Records of consent must be maintained and revocation honored.
+
+Section 6.1 Data Retention and Deletion
+Data must be retained only as long as necessary for the stated purpose and must be securely deleted when no longer needed.
+
+Section 7.1 Incident Response
+Data incidents must be reported promptly and handled according to the incident response plan, including notifications as legally required.
+
+Section 8.1 Exceptions
+Documented exceptions may be granted by the Data Protection Office with compensating controls and a defined expiration date.
+
+Data Governance Policy
+
+Section 1.1 Purpose
+This policy establishes the governance requirements for handling, storing, processing, and transmitting data within the organization to ensure confidentiality, integrity, availability, and regulatory compliance.
+
+Section 2.1 Definitions
+“Personal Data” refers to any information relating to an identified or identifiable natural person.
+“Processor” means a third party that processes data on behalf of the organization under a valid agreement.
+
+Section 3.1 General Principles
+Data must be collected and processed for specified, explicit, and legitimate purposes and not further processed in a manner incompatible with those purposes.
+
+Section 3.2 Security Controls
+Data in transit and at rest must be protected using strong encryption aligned with organizational standards.
+Access to data must follow least privilege and be periodically reviewed.
+
+Section 4.1 Approved Storage Locations
+Production data must be stored within approved data centers or cloud environments under contractual and technical safeguards defined by the organization.
+Use of unapproved locations for production data is prohibited.
+
+Section 4.2 External Processors and Analytics
+Storing or processing personal or production data with external analytics or storage providers is prohibited unless the provider is a verified and approved data processor under a signed data processing agreement and has undergone security and privacy due diligence.
+If external processing is approved, data must be encrypted in transit and at rest, access must be restricted, and data processing must be limited to agreed purposes.
+Explicit data subject consent may be required where applicable laws or policies mandate consent for specific processing activities.
+
+Section 4.3 Data Transfers
+Cross-border data transfers must comply with applicable laws and organizational safeguards (e.g., SCCs, local residency requirements). Transfers that lack adequate safeguards are not allowed.
+
+Section 5.1 Consent and Transparency
+Where consent is required, it must be informed, specific, and unambiguous. Records of consent must be maintained and revocation honored.
+
+Section 6.1 Data Retention and Deletion
+Data must be retained only as long as necessary for the stated purpose and must be securely deleted when no longer needed.
+
+Section 7.1 Incident Response
+Data incidents must be reported promptly and handled according to the incident response plan, including notifications as legally required.
+
+Section 8.1 Exceptions
+Documented exceptions may be granted by the Data Protection Office with compensating controls and a defined expiration date.
+
+
